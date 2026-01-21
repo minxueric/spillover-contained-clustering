@@ -1,7 +1,9 @@
-# WGSR Spillover Effect Simulation
+# Towards Reliable Social A/B Testing: Spillover-Contained Clustering
 
 [![Python 3.7+](https://img.shields.io/badge/python-3.7+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+**Simulation Code for Paper**: *Towards Reliable Social A/B Testing: Spillover-Contained Clustering with Robust Post-Experiment Analysis*
 
 Large-scale simulation demonstrating that **cluster-based AB assignment reduces bias by 88%** compared to UID random assignment in the presence of network spillover effects.
 
@@ -180,8 +182,8 @@ Detailed intermediate data for reproducibility:
 If you use this code in your research, please cite:
 
 ```bibtex
-@article{xu2026wgsr,
-  title={Cluster-based Randomization Reduces Bias in AB Testing with Network Spillovers},
+@article{xu2026reliable,
+  title={Towards Reliable Social A/B Testing: Spillover-Contained Clustering with Robust Post-Experiment Analysis},
   author={Xu, Min},
   journal={Working Paper},
   year={2026}
@@ -219,8 +221,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-**Author**: Min Xu  
-**Email**: [your-email@example.com]  
+**Author**: Xu Min  
+**Email**: minxueric@gmail.com  
 **Date**: January 21, 2026
 
 ---
